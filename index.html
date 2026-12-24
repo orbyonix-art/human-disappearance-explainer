@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<style>
+* {
+  box-sizing: border-box;
+}
+
+html, body {
+  margin: 0;
+  width: 1080px;
+  height: 1920px;
+  overflow: hidden;
+  font-family: Arial, sans-serif;
+}
+
+body {
+  background: radial-gradient(circle, #f0f0f0 10%, transparent 10%);
+  background-size: 40px 40px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  position: relative;
+}
+
+h1 {
+  font-size: 80px;
+  color: black;
+  text-align: center;
+  margin: 0 40px 50px;
+}
+
+h1 span {
+  color: red;
+  font-style: italic;
+}
+
+.card {
+  padding: 20px;
+  margin: 10px;
+  background: white;
+  border-radius: 10px;
+  box-shadow: 0 4px 6px rgba(0,0,0,.1);
+  opacity: 0;
+  transform: scale(0.8);
+  animation: popIn 0.5s ease-out forwards;
+}
+
+.card:nth-of-type(1) {
+  animation-delay: 1s;
+}
+
+.card:nth-of-type(2) {
+  animation-delay: 2s;
+}
+
+.card:nth-of-type(3) {
+  animation-delay: 3s;
+}
+
+.card h2 {
+  font-size: 36px;
+  color: #333;
+}
+
+@keyframes popIn {
+  to {
+    opacity: 1;
+    transform: scale(1);
+  }
+}
+
+.presenter {
+  position: absolute;
+  bottom: 20px;
+  left: 50%;
+  transform: translateX(-50%);
+  font-size: 60px;
+}
+
+.caption {
+  position: absolute;
+  top: 70%;
+  width: 100%;
+  text-align: center;
+  font-size: 30px;
+  font-weight: bold;
+  color: #333;
+}
+</style>
+</head>
+
+<body>
+
+<h1>
+  What if humans
+  <span>vanished</span>?
+</h1>
+
+<div class="card">
+  <h2>Power grids fail instantly.</h2>
+</div>
+
+<div class="card">
+  <h2>Within days, cities go dark.</h2>
+</div>
+
+<div class="card">
+  <h2>Nature reclaims the streets.</h2>
+</div>
+
+<div class="presenter">🧑‍💼</div>
+
+<div class="caption">
+  What if humans vanished?
+</div>
+
+</body>
+</html>
