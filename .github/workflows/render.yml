@@ -1,0 +1,24 @@
+name: Render Explainer
+
+on:
+  push:
+    branches: [main]
+
+jobs:
+  render:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Setup Node
+        uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - name: Install dependencies
+        run: npm install
+      - name: Render Video
+        run: npx hyperframes render --input src/index.tsx --output output.mp4
+      - name: Upload Artifact
+        uses: actions/upload-artifact@v4
+        with:
+          name: video
+          path: output.mp4
