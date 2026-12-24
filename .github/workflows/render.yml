@@ -17,7 +17,7 @@ jobs:
       - name: Install dependencies
         run: npm install
       - name: Render Video
-        run: npx hyperframes render --input src/index.tsx --output output.mp4
+        run: npx hyperframes render --output output.mp4
       - name: Upload Artifact
         uses: actions/upload-artifact@v4
         with:
