@@ -2,7 +2,8 @@ name: Render Explainer
 
 on:
   push:
-    branches: [main]
+    branches:
+      - master
 
 jobs:
   render:
